@@ -1,0 +1,6 @@
+{
+  "name": "Wealth Properties Realtors / Home & Abroad",
+  "description": "Real estate agency in Nkwelle Ezunaka, Anambra State, Nigeria offering residential, commercial, luxury, land, rental, development, investment, and property management services.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
